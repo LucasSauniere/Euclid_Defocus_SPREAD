@@ -1,6 +1,6 @@
 # Command-line pipeline
 
-The batch command from the earlier checkout now uses the same packaged processing stages as the standalone scripts. The analysis notebooks and the `focus` and `finefocus` profiles still use the reorganized source package.
+The batch command prepares observed stellar PSFs from Euclid NISP commissioning data for an external SPREAD predictor, then reconnects the returned aberration estimates to the original observations. It uses the same processing stages as the standalone scripts and supports the `focus` and `finefocus` profiles. Flight data and SPREAD’s model weights are not bundled.
 
 ```sh
 uv sync --locked --no-default-groups --group dev
