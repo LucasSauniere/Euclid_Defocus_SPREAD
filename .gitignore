@@ -1,0 +1,116 @@
+# Ignore all data folder contents
+data/
+*/data/
+**/data/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+.pytest_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+.coverage.*
+*.egg
+MANIFEST
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# IPython
+profile_default/
+ipython_config.py
+
+# Environment variables
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Large files / temporary files
+*.fits
+*.fit
+*.fz
+*.gz
+*.tar
+*.zip
+*.rar
+*.7z
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+temp/
+tmp/
+*.tmp
+notebooks/runs/
+*.temp
+
+# LaTeX
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+
+# Plots (optional - remove if you want to track plots)
+# plots/*.png
+# plots/*.jpg
+# plots/*.pdf
+# Local-only source notes, archived notebook outputs, data and figures
+/.local-merge/
+/notebooks/archive/
+/notebooks/local-lowercase/
+/notebooks/local-originals/
+/archive/
+/colormaps/
+*.h5
+*.hdf5
+*.parquet
+*.pth
+*.pt
+*.pkl
+*.npz

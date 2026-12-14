@@ -1,0 +1,15 @@
+{
+  "type_focus": "focus",
+  "detector_ids": null,
+  "aberration_type": "defocus",
+  "dict_conditions": {
+    "phot_rp_mean_mag": [15.0, 16.0],
+    "classprob_dsc_combmod_star": [0.999, 1.0],
+    "teff_gspphot": "notna"
+  },
+  "filter_saturated": true,
+  "filter_multiple_sources": true,
+  "use_global_scale": false,
+  "centroid_method": "windowed_centroid",
+  "ee_method": "profile"
+}

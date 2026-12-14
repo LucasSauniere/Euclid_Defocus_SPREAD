@@ -1,0 +1,71 @@
+[build-system]
+requires = ["setuptools>=80.9,<81"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "euclid-defocus"
+version = "0.1.0"
+description = "Euclid NISP focus analysis, astrometry, PSF preparation, and aberration validation"
+readme = "README.md"
+authors = [{ name = "Lucas Sauniere" }]
+requires-python = ">=3.10,<3.13"
+# Preserve the numerical stack from the previous Conda environment.
+# uv.lock pins the complete dependency graph, including transitive packages.
+dependencies = [
+    "numpy==2.2.6",
+    "scipy==1.15.2",
+    "pandas==2.3.0",
+    "astropy==6.1.7",
+    "matplotlib==3.10.3",
+    "astropop==0.9.4",
+    "astroquery>=0.4.7,<0.5",
+    "h5py>=3.11,<4",
+    "tables>=3.9,<4",
+    "netCDF4>=1.6,<2",
+    "photutils>=2,<3",
+    "tqdm>=4.66,<5",
+]
+
+[project.scripts]
+euclid-defocus-pipeline = "euclid_defocus.pipeline:main"
+
+[project.optional-dependencies]
+optics = [
+    "dLux>=0.14,<0.15",
+    "jax>=0.4.30,<0.5",
+    "zodiax>=0.4.1,<0.5",
+    "optax>=0.2,<0.3",
+]
+classification = [
+    "torch>=2.5,<3",
+    "scikit-learn>=1.5,<2",
+]
+animation = [
+    "manim>=0.18,<0.20",
+    "opencv-python>=4.10,<4.12",
+]
+
+
+[dependency-groups]
+notebooks = [
+    "jupyterlab==4.4.4",
+    "ipykernel==6.29.5",
+    "ipywidgets==8.1.7",
+    "nbclient>=0.10,<0.11",
+    "nbformat>=5.10,<6",
+    "seaborn>=0.13,<0.14",
+    "plotly>=5.24,<7",
+    "pillow>=11.2,<13",
+]
+dev = ["pytest>=8.3,<9"]
+
+[tool.uv]
+default-groups = ["dev", "notebooks"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["euclid_defocus*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
